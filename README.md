@@ -58,6 +58,16 @@ Stay tuned for more examples and developer tools.
 
 ## Get Started
 
+## Downloads and Installation
+
+Official installation instructions and distribution releases:
+
+- [Inn-Book Distribution](https://github.com/innbook-platform/innbook-distribution)
+- [Latest Releases](https://github.com/innbook-platform/innbook-distribution/releases)
+- [Linux Installation Guide](https://github.com/innbook-platform/innbook-distribution/blob/main/INSTALLATION.md)
+
+Official website: https://inn-book.com
+
 Visit [inn-book.com](https://inn-book.com) to learn more about the platform and start using Inn-Book.
 
 **Inn-Book — Professional hotel management software. Free to use.**
